@@ -49,3 +49,6 @@ exclude:
   - Gemfile.lock
   - vendor/
 
+  - _projects/2021-radio-rendering.md
+  - _projects/2022-trig-analysis.md
+  - _projects/2023-spaceship-design.md
