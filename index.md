@@ -1,10 +1,7 @@
 ---
 layout: home
-title: Home
 ---
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I study mechanical engineering at Cornell University. My coursework includes thermodynamics and engineering mechanics, and I work on the Currents subteam of Cornell University Sustainable Design.
